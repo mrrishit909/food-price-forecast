@@ -1,0 +1,25 @@
+{
+  "pulled": "2026-10-03",
+  "files": {
+    "food_price_indices_data.csv": {
+      "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?download=true",
+      "bytes": 48110,
+      "sha256": "1e7b4cab727d65ad85ac056a1f4ec21285c3294aebdacb08f01e10be490a4098"
+    },
+    "CPIUFDSL.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUFDSL",
+      "bytes": 17743,
+      "sha256": "59ecbf2bf53f3a5cf81aaabb552610b855e0a2c257b1fb4a9a1fc991f12cd74b"
+    },
+    "CUSR0000SAF11.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAF11",
+      "bytes": 16665,
+      "sha256": "eb9899ee42cf7035384ac17ca6595968621a522f364c2c38d47afd58c57c78d3"
+    },
+    "CPIAUCSL.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+      "bytes": 17744,
+      "sha256": "f8ecddf53a9a9a74dda92c2c4204e6039466fcb744bc74171b73b5f6aac48119"
+    }
+  }
+}
