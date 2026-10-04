@@ -1,0 +1,10 @@
+key,value
+low month,202005.0
+low,91.2
+peak month,202203.0
+peak,160.2
+months from low to peak,22.0
+"log rise of the FAO index, low to peak",0.5633681375539732
+"log rise of US food prices, low to 12 months after the peak",0.17874292435060912
+"log rise of US food prices, low to the peak",0.09751666853251617
+"log change of the FAO index, peak to latest",-0.1637681488982068

@@ -1,0 +1,18 @@
+check,value
+months in the FAO index,441.0
+first month,199001.0
+last month,202609.0
+missing values,0.0
+base period 2014-2016 mean of the index,100.0
+CPIUFDSL months,956.0
+CPIUFDSL last month,202608.0
+CPIUFDSL months with no value since 1990,1.0
+CPIUFDSL first of them,202510.0
+CUSR0000SAF11 months,896.0
+CUSR0000SAF11 last month,202608.0
+CUSR0000SAF11 months with no value since 1990,1.0
+CUSR0000SAF11 first of them,202510.0
+CPIAUCSL months,956.0
+CPIAUCSL last month,202608.0
+CPIAUCSL months with no value since 1990,1.0
+CPIAUCSL first of them,202510.0
